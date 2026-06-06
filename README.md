@@ -35,7 +35,7 @@ How to Run
 
 1. Clone the repository:
 
-git clone https://github.com/your-username/word-guessing-game.git
+git clone [https://github.com/your-username/word-guessing-game.git](https://github.com/AbineshGokul/Hangman_Planning-Word-Guessing-Game-)
 
 2. Open the project directory:
 
